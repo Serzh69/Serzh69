@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi 👋
 
-<!--
-**Serzh69/Serzh69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Serhii from Ukraine 🇺🇦
 
-Here are some ideas to get you started:
+## Python & AI Automation Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- Python
+- OpenAI API
+- AI Automation
+- Telegram Bots
+- APIs
+- GitHub
+
+### Currently Learning
+- Python Development
+- AI Integrations
+- Automation Systems
+
+### Projects
+🚀 Coming soon
